@@ -1,0 +1,8 @@
+{
+    "name": "rwasi/complex",
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.5",
+        "tecnickcom/tcpdf": "^6.11",
+        "endroid/qr-code": "^6.0"
+    }
+}

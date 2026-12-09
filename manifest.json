@@ -1,0 +1,22 @@
+{
+  "name": "COMPLEX",
+  "short_name": "COMPLEX",
+  "description": "Système de gestion scolaire ERP COMPLEX",
+  "start_url": "/complex/index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#11141a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "images/logo/logo_icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/logo/logo_icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
